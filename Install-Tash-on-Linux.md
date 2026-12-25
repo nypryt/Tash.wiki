@@ -1,6 +1,6 @@
 # Install on Linux
 
-Builds: `amd64`, `arm64`, `armv7`. Run `uname -m`: `x86_64` = amd64, `aarch64` = arm64, `armv7l` = armv7.
+Builds: `amd64`, `arm64`, `armv7`. Run `uname -m`: `x86_64` = amd64, `aarch64` = arm64, `32bit` = armv7.
 
 ## Installer
 Download `tash_1.2.1_linux_<arch>_installer` from [Releases](https://github.com/nypryt/Tash/releases), then:
