@@ -5,7 +5,7 @@ Builds: `amd64`, `arm64`, `386`.
 ## Installer
 1. Download `tash_1.2.1_windows_<arch>_setup.exe` from [Releases](https://github.com/nypryt/Tash/releases).
 2. Run it. If SmartScreen warns you, check the file (see below) before choosing to run it.
-3. Read the Terms and type `YES`.
+3. Read the Terms and type `YES`,  `y` , `sure` or variants of yes to accept.
 4. Open a **new** terminal and run `tash`.
 
 It installs to `%LOCALAPPDATA%\Programs\Tash`, stores settings in `%APPDATA%\Tash`, and sets `PATH` and `TASH_HOME` for your user. It also **installs Tailscale and Go if they are missing** (winget first, then official downloads).
