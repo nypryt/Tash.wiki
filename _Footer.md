@@ -1,0 +1,1 @@
+Tash © 2026 Nypr Studioz · [Releases](https://github.com/nypryt/Tash/releases) · [Report a problem](https://github.com/nypryt/Tash/issues) · [License](https://github.com/nypryt/Tash/blob/main/LICENSE.md)
